@@ -1,103 +1,184 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+    <div className="min-h-screen bg-gray-50 text-gray-800 p-6">
+      {/* Header */}
+      <header className="text-center mb-10">
+        <h1 className="text-4xl font-bold mb-2">Anuradha Belgaonkar</h1>
+        <p className="text-lg mb-4">
+          Backend Developer | Java | Spring Boot | Microservices
+        </p>
+        <div className="flex justify-center gap-4">
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://github.com/annubelgaonkar"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noreferrer"
+            className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
+            GitHub
           </a>
           <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://www.linkedin.com/in/anuradha-belgaonkar"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noreferrer"
+            className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
           >
-            Read our docs
+            LinkedIn
+          </a>
+          <a
+            href="https://www.learndaily.in"
+            target="_blank"
+            rel="noreferrer"
+            className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
+          >
+            Portfolio
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </header>
+
+      {/* Skills Section */}
+      <section className="mb-12">
+        <h2 className="text-2xl font-semibold mb-4">Skills</h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          {[
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "Kafka",
+            "Redis",
+            "MySQL",
+            "PostgreSQL",
+            "AWS",
+            "JUnit 5",
+            "Mockito",
+          ].map((skill) => (
+            <div
+              key={skill}
+              className="p-3 bg-white shadow rounded-2xl text-center"
+            >
+              {skill}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Projects Section */}
+     
+<section className="mb-12">
+  <h2 className="text-2xl font-semibold mb-6">Projects</h2>
+  <div className="grid md:grid-cols-2 gap-6">
+    
+    {/* Project 1 */}
+    <div className="p-6 bg-white shadow-xl rounded-2xl">
+      <h3 className="text-xl font-bold mb-2">
+        Learn Daily – AI-Powered Learning Platform
+      </h3>
+      <p className="mb-3 text-sm text-gray-600">
+        Spring Boot, Microservices, PostgreSQL, OpenAI API
+      </p>
+      <ul className="list-disc list-inside mb-4 text-sm">
+        <li>Developed scalable microservices backend (Auth, Session, LLM).</li>
+        <li>Improved API latency by 20%, boosted engagement by 25%.</li>
+        <li>Maintained 85%+ unit test coverage (JUnit 5, Mockito).</li>
+      </ul>
+      <a
+        href="https://github.com/annubelgaonkar/QnASessionService"
+        target="_blank"
+        rel="noreferrer"
+        className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
+      >
+        GitHub Repo
+      </a>
+    </div>
+
+    {/* Project 2 */}
+    <div className="p-6 bg-white shadow-xl rounded-2xl">
+      <h3 className="text-xl font-bold mb-2">E-Commerce Backend</h3>
+      <p className="mb-3 text-sm text-gray-600">
+        Spring Boot, Kafka, Redis, MySQL
+      </p>
+      <ul className="list-disc list-inside mb-4 text-sm">
+        <li>Built microservices (Product, Order, Payment, Auth).</li>
+        <li>Reduced latency (500ms → 50ms) with Redis caching.</li>
+        <li>Integrated Stripe & Razorpay, tested 100+ transactions.</li>
+      </ul>
+      <a
+        href="https://github.com/annubelgaonkar/ProductServicesDec2024"
+        target="_blank"
+        rel="noreferrer"
+        className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
+      >
+        GitHub Repo
+      </a>
+    </div>
+
+    {/* Project 3 */}
+    <div className="p-6 bg-white shadow-xl rounded-2xl">
+      <h3 className="text-xl font-bold mb-2">GitHub Repo Searcher</h3>
+      <p className="mb-3 text-sm text-gray-600">
+        React, GitHub API, Axios
+      </p>
+      <ul className="list-disc list-inside mb-4 text-sm">
+        <li>Built a web app to search GitHub repositories by username.</li>
+        <li>Integrated GitHub REST API with Axios for data fetching.</li>
+        <li>Displayed repo details (name, stars, forks) in a responsive UI.</li>
+      </ul>
+      <a
+        href="https://github.com/annubelgaonkar/GithubRepoSearcher"
+        target="_blank"
+        rel="noreferrer"
+        className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
+      >
+        GitHub Repo
+      </a>
+    </div>
+
+    {/* Project 4 */}
+    <div className="p-6 bg-white shadow-xl rounded-2xl">
+      <h3 className="text-xl font-bold mb-2">Weather Service</h3>
+      <p className="mb-3 text-sm text-gray-600">
+        Java, Spring Boot, OpenWeather API
+      </p>
+      <ul className="list-disc list-inside mb-4 text-sm">
+        <li>Developed a REST API to fetch real-time weather data.</li>
+        <li>Integrated with OpenWeather API for live forecasts.</li>
+        <li>Implemented structured error handling and response formatting.</li>
+      </ul>
+      <a
+        href="https://github.com/annubelgaonkar/Weather_service"
+        target="_blank"
+        rel="noreferrer"
+        className="px-4 py-2 border rounded-xl shadow bg-white hover:bg-gray-100"
+      >
+        GitHub Repo
+      </a>
+    </div>
+
+  </div>
+</section>
+         
+
+      {/* Achievements Section */}
+      <section className="mb-12">
+        <h2 className="text-2xl font-semibold mb-4">Achievements</h2>
+        <ul className="list-disc list-inside space-y-2 text-sm">
+          <li>Solved 300+ DSA problems on LeetCode & Scaler.</li>
+          <li>Top 5% Learner at Scaler Academy.</li>
+          <li>Independently built and deployed backend systems.</li>
+        </ul>
+      </section>
+
+      {/* Education Section */}
+      <section>
+        <h2 className="text-2xl font-semibold mb-4">Education</h2>
+        <ul className="space-y-3 text-sm">
+          <li>
+            <strong>Scaler Academy</strong> – Software Development & Problem Solving (2024–2025)
+          </li>
+          <li>
+            <strong>BCA</strong>, Bharatesh College of Computer Applications, Belgaum (2011–2014)
+          </li>
+        </ul>
+      </section>
     </div>
   );
 }
